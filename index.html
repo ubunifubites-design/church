@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Path 4 Life Church - Contribution Form</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ===================== Body & Background ===================== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('pexels-leonardodourado-13011294.jpg') no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+  animation: fadeInBg 1.5s ease-in-out;
+}
+
+@keyframes fadeInBg {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+/* ===================== Container ===================== */
+.container {
+  background: rgba(255,255,255,0.97);
+  border-radius: 18px;
+  max-width: 600px;
+  width: 92%;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.35);
+  box-sizing: border-box;
+  transform: translateY(-20px);
+  animation: slideUp 0.8s forwards;
+}
+
+@keyframes slideUp {
+  from {transform: translateY(-20px); opacity: 0;}
+  to {transform: translateY(0); opacity: 1;}
+}
+
+/* ===================== Logo & Titles ===================== */
+.logo {
+  max-width: 120px;
+  margin-bottom: 10px;
+  animation: bounceLogo 1s ease;
+}
+
+@keyframes bounceLogo {
+  0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+  40% {transform: translateY(-10px);}
+  60% {transform: translateY(-5px);}
+}
+
+h1 {
+  color: #1c3c8c;
+  margin-bottom: 6px;
+  font-size: 24px;
+  font-weight: 700;
+  animation: fadeIn 1.2s ease forwards;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 20px;
+  animation: fadeIn 1.4s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+/* ===================== Inputs & Buttons ===================== */
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin: 9px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border: 1px solid #1c3c8c;
+  box-shadow: 0 0 8px rgba(28, 60, 140, 0.4);
+}
+
+button {
+  background: #1c3c8c;
+  color: #fff;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 12px;
+  font-weight: 600;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #142a61;
+  transform: translateY(-2px);
+}
+
+/* ===================== Message & Notes ===================== */
+#message {
+  margin-top: 15px;
+  font-weight: bold;
+  color: green;
+  display: none;
+  animation: fadeIn 0.8s ease forwards;
+}
+
+.note {
+  background: #f3f6ff;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-size: 13px;
+  color: #333;
+  border-left: 4px solid #1c3c8c;
+  text-align: left;
+  animation: slideLeft 0.8s ease forwards;
+}
+
+@keyframes slideLeft {
+  from {transform: translateX(-20px); opacity: 0;}
+  to {transform: translateX(0); opacity: 1;}
+}
+
+/* ===================== Button Group ===================== */
+.button-group {
+  margin-top: 18px;
+  display: none;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.button-group button {
+  width: 48%;
+}
+
+/* ===================== Footer ===================== */
+.footer {
+  margin-top: 18px;
+  font-size: 13px;
+  color: #555;
+}
+
+/* ===================== Responsive ===================== */
+@media (max-width: 768px) {
+  body {
+    align-items: flex-start;
+    padding: 20px 0;
+  }
+
+  .container {
+    max-height: 95vh;
+    overflow-y: auto;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  input, select, button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <img src="Path-4-Life-logo-327x115x0x3x327x109x1697514806.jpg" class="logo" alt="Path 4 Life Logo">
+
+  <h1>Path 4 Life Church Contribution</h1>
+  <p class="subtitle">Fill the form below then proceed to payment.</p>
+
+  <div class="note">
+    Faith Contribution Towards the Church Installation Service<br>
+    Your giving is a blessing to the ministry.
+  </div>
+
+  <form id="churchForm">
+    <input type="text" name="fullName" placeholder="Your Full Name" required>
+    <input type="tel" name="phoneNumber" placeholder="Your Phone Number" required>
+    <input type="text" name="place" placeholder="Where are you coming from? (Town / Area)" required>
+    <input type="text" name="contributeThrough" placeholder="Name of the Person You Are Contributing Through" required>
+    <select name="relationship" required>
+      <option value="">Your Relationship to the Person</option>
+      <option>Friend</option>
+      <option>Brother</option>
+      <option>Sister</option>
+      <option>Cousin</option>
+      <option>Parent</option>
+      <option>Other</option>
+    </select>
+    <select name="purpose" required>
+      <option value="">Purpose of Contribution</option>
+      <option>Tithe</option>
+      <option>Offering</option>
+      <option>Thanksgiving</option>
+      <option>Building Fund</option>
+      <option>Installation Service</option>
+      <option>Special Seed</option>
+      <option>Other</option>
+    </select>
+    <input type="number" name="amount" placeholder="Enter Amount (KES)" required min="1">
+
+    <button type="submit">Submit Contribution Details</button>
+  </form>
+
+  <div id="message"></div>
+
+  <div class="button-group" id="buttonsAfterReg">
+    <button id="homeButton">Home</button>
+  </div>
+
+  <div class="footer">Path 4 Life Church © 2026 | Digital Contribution Form</div>
+</div>
+
+<script src="https://js.paystack.co/v1/inline.js"></script>
+<script>
+// GOOGLE FORM SETTINGS
+const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSd03_ciE9mNTULY_PRX90ueZ9aPIzAA2G8g0DQZfJdpqJQomA/formResponse";
+
+const ENTRY_IDS = {
+  fullName: "entry.1938194976",
+  phoneNumber: "entry.1775341554",
+  place: "entry.238233011",
+  contributeThrough: "entry.1685903370",
+  relationship: "entry.1424866627",
+  purpose: "entry.851815878",
+  amount: "entry.2094506088"
+};
+
+// FORM ELEMENTS
+const churchForm = document.getElementById("churchForm");
+const message = document.getElementById("message");
+const homeButton = document.getElementById("homeButton");
+
+let regDataGlobal = null;
+let regReference = null;
+
+// FORM SUBMISSION + PAYMENT
+churchForm.addEventListener("submit", function(e){
+  e.preventDefault();
+
+  // Collect form data
+  regDataGlobal = {
+    fullName: churchForm.fullName.value,
+    phoneNumber: churchForm.phoneNumber.value,
+    place: churchForm.place.value,
+    contributeThrough: churchForm.contributeThrough.value,
+    relationship: churchForm.relationship.value,
+    purpose: churchForm.purpose.value,
+    amount: churchForm.amount.value
+  };
+
+  regReference = "P4L_" + Date.now();
+
+  const amountKES = parseFloat(regDataGlobal.amount);
+  if(isNaN(amountKES) || amountKES <= 0){
+    alert("Please enter a valid amount.");
+    return;
+  }
+
+  // Open Paystack payment
+  const handler = PaystackPop.setup({
+    key: 'pk_live_4279d06f72d52763a9a2b93c18f267ac57a3f5ed',
+    email: "path4lifechurch@gmail.com",
+    amount: amountKES * 100,
+    currency: "KES",
+    ref: regReference,
+    channels: ['card', 'bank', 'ussd', 'mobile_money'],
+    metadata: {
+      custom_fields: [
+        {display_name: "Contributor Name", variable_name: "contributor_name", value: regDataGlobal.fullName},
+        {display_name: "Phone Number", variable_name: "phone_number", value: regDataGlobal.phoneNumber},
+        {display_name: "Contribution Through", variable_name: "contribute_through", value: regDataGlobal.contributeThrough},
+        {display_name: "Purpose", variable_name: "purpose", value: regDataGlobal.purpose}
+      ]
+    },
+    callback: function(response){
+      // Payment successful ✅, now submit to Google Form
+      const formData = new FormData();
+      for (const key in ENTRY_IDS) {
+        formData.append(ENTRY_IDS[key], regDataGlobal[key]);
+      }
+
+      fetch(GOOGLE_FORM_URL, { method: "POST", mode: "no-cors", body: formData })
+        .finally(() => {
+          message.style.display = "block";
+          message.textContent = "Payment successful! Your contribution has been recorded.";
+          churchForm.style.display = "none";
+        });
+    },
+    onClose: function(){
+      alert("Payment cancelled. Your contribution was not recorded.");
+    }
+  });
+
+  handler.openIframe();
+});
+
+// HOME BUTTON
+homeButton.addEventListener("click", function(){
+  window.location.reload();
+});
+</script>
+
+</body>
+</html>
